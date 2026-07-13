@@ -1,0 +1,14 @@
+{
+  "name": "xiaotingxie",
+  "version": "1.0.0",
+  "description": "小听写 - 给小学生的听写/默写自学工具（英语 + 语文，间隔复习，纯前端零依赖）",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test src"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
